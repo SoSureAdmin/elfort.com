@@ -26,7 +26,6 @@ export default function SiteHeader() {
   return (
     <header className="relative z-50 border-b border-white/[0.08]">
       <div className="flex min-h-[96px] items-center justify-between gap-6 py-5">
-
         {/* Brand identity */}
 
         <Link
@@ -35,14 +34,16 @@ export default function SiteHeader() {
           onClick={() => setMenuOpen(false)}
           className="group flex shrink-0 items-center gap-4"
         >
-          <Image
-            src="/brand/monogram-gold.svg"
-            alt=""
-            width={50}
-            height={50}
-            priority
-            className="h-[50px] w-auto transition-opacity duration-300 group-hover:opacity-75"
-          />
+          <div className="relative h-[50px] w-[50px] shrink-0">
+            <Image
+              src="/brand/monogram-gold.svg"
+              alt=""
+              fill
+              priority
+              sizes="50px"
+              className="object-contain transition-opacity duration-300 group-hover:opacity-75"
+            />
+          </div>
 
           <div className="border-l border-white/10 pl-4">
             <div className="text-sm font-medium uppercase tracking-[0.24em] text-white/90">

@@ -13,24 +13,24 @@ const navigation = [
 export default function SiteFooter() {
   return (
     <footer className="border-t border-white/[0.08] pb-8 pt-12 md:pt-16">
-
       {/* Brand and navigation */}
 
       <div className="flex flex-col justify-between gap-12 lg:flex-row lg:items-start">
-
         <div className="max-w-[480px]">
           <Link
             href="/"
             aria-label="Elfort — Home"
             className="group inline-flex items-center gap-4"
           >
-            <Image
-              src="/brand/monogram-gold.svg"
-              alt=""
-              width={50}
-              height={50}
-              className="h-[50px] w-auto transition-opacity duration-300 group-hover:opacity-75"
-            />
+            <div className="relative h-[50px] w-[50px] shrink-0">
+              <Image
+                src="/brand/monogram-gold.svg"
+                alt=""
+                fill
+                sizes="50px"
+                className="object-contain transition-opacity duration-300 group-hover:opacity-75"
+              />
+            </div>
 
             <div className="border-l border-white/10 pl-4">
               <div className="text-sm font-medium uppercase tracking-[0.24em] text-white/90">
