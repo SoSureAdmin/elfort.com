@@ -93,7 +93,7 @@ export default function ContactPage() {
             <p>
               If something you have read here resonates
               with you, I&apos;d be pleased to hear from you.
-            </p>
+            </p><div className="mt-8 flex items-center gap-5"><img src="/daniel-new.png" alt="Daniel Conn Elfort" width={110} height={140} className="h-[140px] w-[110px] border border-[#c9a962]/35 object-cover" /><div><p className="font-serif text-lg text-[#f4f1eb]">Daniel Conn Elfort</p><p className="mt-1 text-[10px] uppercase tracking-[0.18em] text-white/45">Copenhagen, Denmark</p></div></div>
           </div>
         </div>
       </div>

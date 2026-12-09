@@ -2,16 +2,16 @@ import Image from "next/image";
 
 const milestones = [
   {
-    label: "Technology",
-    title: "Commodore 64",
-    description:
-      "A personal computer turned into a professional business tool.",
-  },
-  {
     label: "Engineering",
     title: "Brüel & Kjær",
     description:
       "Professional acoustic measurement instruments.",
+  },
+  {
+    label: "Technology",
+    title: "Commodore 64",
+    description:
+      "A personal computer turned into a professional business tool.",
   },
   {
     label: "Determination",
