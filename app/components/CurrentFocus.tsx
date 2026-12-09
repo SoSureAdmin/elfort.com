@@ -163,7 +163,7 @@ export default function CurrentFocus() {
           <div className="grid items-start gap-8 lg:grid-cols-[1fr_1fr] lg:gap-16">
             <div>
               <h2 className="text-6xl font-semibold leading-none tracking-[-0.055em] text-white md:text-7xl lg:text-[88px]">
-                <span className="text-[#3E8BFF]">So</span><span className="text-[#C9A962]">Sure</span>
+                <span className="text-[#3E8BFF]">SoSure</span>
               </h2>
 
               <p className="mt-7 max-w-[500px] font-serif text-2xl leading-relaxed tracking-[-0.025em] text-[#f4f1eb] md:text-3xl">

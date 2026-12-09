@@ -254,7 +254,7 @@ export default function Hero() {
               </p>
 
               <h2 className="mt-4 text-5xl font-semibold tracking-[-0.06em] text-white md:text-6xl">
-                <span className="text-[#3E8BFF]">So</span><span className="text-[#C9A962]">Sure</span>
+                <span className="text-[#3E8BFF]">SoSure</span>
               </h2>
 
               <p className="mt-4 max-w-[540px] text-base leading-relaxed text-white/80 md:text-xl">
